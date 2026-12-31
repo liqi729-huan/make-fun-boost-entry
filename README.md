@@ -17,7 +17,7 @@ It validates `POSTS.json` (1–4 X post addresses) and prints a summary.
 ## Status / blockers before submission
 
 - The post currently in POSTS.json
-  (https://x.com/Liqi729/status/2138468262400913811) tags @makefunnn and
+  (https://x.com/Liqi729/status/2138469963451314554) tags @makefunnn and
   carries no make.fun play code. The bounty requires each post's own words to
   carry make.fun and/or a tag of @makefunai, plus the entrant's play code.
   A compliant replacement post (quote of a pool post, liked, with play code)
